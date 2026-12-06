@@ -28,11 +28,9 @@
 
 ![Ace 应用页复制 Key 或管理 Key（已脱敏）](../_assets/tutorial/get-api-key-en.png)
 
-专用 Key 可命名为 `AstrBot Veo`；到期和限额按需设置。下图中的 `Dify tutorial` 是旧示例名称，不需要照抄。
+专用 Key 可命名为 `AstrBot Veo`；到期和限额按需设置。
 
-![创建专用 API Key（共享 Ace 页面，非 AstrBot）](../_assets/tutorial/create-api-key-en.png)
-
-两张图于 **2026-10-19** 复用核验，原拍摄日期未知，凭据/App ID/余额均已脱敏；这是共享 Ace Applications 页面，不是 AstrBot 安装或真实调用证明。[原图来源与限制](../_assets/tutorial/sources.json)。
+上图于 **2026-10-19** 复用核验，原拍摄日期未知，凭据/App ID/余额均已脱敏；这是共享 Ace Applications 页面，不是 AstrBot 安装或真实调用证明。[原图来源与限制](../_assets/tutorial/sources.json)。
 
 ### 在 AstrBot 填写哪里
 

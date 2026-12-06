@@ -26,11 +26,9 @@ Select a chat model that supports tool calling. Allow both Veo tools in the conv
 
 ![Copy an Ace key or open Manage Keys (redacted)](_assets/tutorial/get-api-key-en.png)
 
-Use a name such as `AstrBot Veo` and set expiry/limits as needed. The screenshot’s `Dify tutorial` is an older example, not a required label.
+Use a name such as `AstrBot Veo` and set expiry/limits as needed.
 
-![Create an optional dedicated API key (shared Ace page, not AstrBot)](_assets/tutorial/create-api-key-en.png)
-
-Images were reused and checked on **2026-10-19**; original capture dates are unknown. Credentials, App ID and balance are redacted. This is the shared Ace Applications UI, not proof of AstrBot installation or a live service call. [Image sources and limits](_assets/tutorial/sources.json).
+The screenshot was checked on **2026-10-19**; the original capture date is unknown. Credentials, App ID and balance are redacted. This is the shared Ace Applications UI, not proof of AstrBot installation or a live service call. [Image sources and limits](_assets/tutorial/sources.json).
 
 ### Where to paste it in AstrBot
 
